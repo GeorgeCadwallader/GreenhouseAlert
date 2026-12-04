@@ -1,15 +1,15 @@
 {
   "current": {
-    "lastRunAt": "2026-12-04T16:10:53.958Z",
+    "lastRunAt": "2026-12-04T23:22:35.453Z",
     "lastBreach": null
   },
   "history": [
     {
       "date": "2026-12-04",
-      "runs": 1,
+      "runs": 2,
       "errors": 0,
-      "maxGustForecastMph": 14.8,
-      "maxSustainedForecastMph": 6.9,
+      "maxGustForecastMph": 17.7,
+      "maxSustainedForecastMph": 9.2,
       "breachesDetected": 0,
       "notificationsSent": 0,
       "notifications": []
