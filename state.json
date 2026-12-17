@@ -1,12 +1,12 @@
 {
   "current": {
-    "lastRunAt": "2026-12-17T00:29:24.218Z",
+    "lastRunAt": "2026-12-17T06:21:42.698Z",
     "lastBreach": null
   },
   "history": [
     {
       "date": "2026-12-17",
-      "runs": 1,
+      "runs": 2,
       "errors": 0,
       "maxGustForecastMph": 43,
       "maxSustainedForecastMph": 22.1,
