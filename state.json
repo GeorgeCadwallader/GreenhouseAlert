@@ -1,20 +1,15 @@
 {
   "current": {
-    "lastRunAt": "2026-12-18T01:50:21.321Z",
-    "lastBreach": {
-      "notifiedAt": "2026-12-18T01:50:21.321Z",
-      "peakHour": "2026-12-18T02:00",
-      "peakGustMph": 33.3,
-      "peakSustainedMph": 17
-    }
+    "lastRunAt": "2026-12-18T07:26:10.463Z",
+    "lastBreach": null
   },
   "history": [
     {
       "date": "2026-12-18",
-      "runs": 1,
+      "runs": 2,
       "errors": 0,
-      "maxGustForecastMph": 36.2,
-      "maxSustainedForecastMph": 18.6,
+      "maxGustForecastMph": 43.2,
+      "maxSustainedForecastMph": 22.1,
       "breachesDetected": 1,
       "notificationsSent": 1,
       "notifications": [
