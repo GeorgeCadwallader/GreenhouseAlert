@@ -1,18 +1,31 @@
 {
   "current": {
-    "lastRunAt": "2026-12-24T02:57:17.706Z",
-    "lastBreach": null
+    "lastRunAt": "2026-12-24T09:43:16.627Z",
+    "lastBreach": {
+      "notifiedAt": "2026-12-24T09:43:16.627Z",
+      "peakHour": "2026-12-24T10:00",
+      "peakGustMph": 28.2,
+      "peakSustainedMph": 14.8
+    }
   },
   "history": [
     {
       "date": "2026-12-24",
-      "runs": 1,
+      "runs": 2,
       "errors": 0,
-      "maxGustForecastMph": 27.1,
-      "maxSustainedForecastMph": 14.1,
-      "breachesDetected": 0,
-      "notificationsSent": 0,
-      "notifications": []
+      "maxGustForecastMph": 28.6,
+      "maxSustainedForecastMph": 15,
+      "breachesDetected": 1,
+      "notificationsSent": 1,
+      "notifications": [
+        {
+          "at": "2026-12-24T09:43:16.627Z",
+          "forPeakHour": "2026-12-24T10:00",
+          "gustMph": 28.2,
+          "sustainedMph": 14.8,
+          "reason": "first-breach"
+        }
+      ]
     },
     {
       "date": "2026-12-23",
