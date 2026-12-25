@@ -1,9 +1,19 @@
 {
   "current": {
-    "lastRunAt": "2026-12-24T21:42:49.540Z",
+    "lastRunAt": "2026-12-25T01:57:25.862Z",
     "lastBreach": null
   },
   "history": [
+    {
+      "date": "2026-12-25",
+      "runs": 1,
+      "errors": 0,
+      "maxGustForecastMph": 24.4,
+      "maxSustainedForecastMph": 12.5,
+      "breachesDetected": 0,
+      "notificationsSent": 0,
+      "notifications": []
+    },
     {
       "date": "2026-12-24",
       "runs": 4,
@@ -98,38 +108,6 @@
           "forPeakHour": "2026-12-19T02:00",
           "gustMph": 40.5,
           "sustainedMph": 20.6,
-          "reason": "gust-increased"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "runs": 5,
-      "errors": 0,
-      "maxGustForecastMph": 48.3,
-      "maxSustainedForecastMph": 24.4,
-      "breachesDetected": 3,
-      "notificationsSent": 3,
-      "notifications": [
-        {
-          "at": "2026-12-18T01:50:21.321Z",
-          "forPeakHour": "2026-12-18T02:00",
-          "gustMph": 33.3,
-          "sustainedMph": 17,
-          "reason": "cooldown-expired"
-        },
-        {
-          "at": "2026-12-18T19:05:16.629Z",
-          "forPeakHour": "2026-12-18T21:00",
-          "gustMph": 27.1,
-          "sustainedMph": 13.9,
-          "reason": "first-breach"
-        },
-        {
-          "at": "2026-12-18T22:55:31.935Z",
-          "forPeakHour": "2026-12-19T00:00",
-          "gustMph": 34.9,
-          "sustainedMph": 17.9,
           "reason": "gust-increased"
         }
       ]
