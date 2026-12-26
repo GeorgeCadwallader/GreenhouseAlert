@@ -1,22 +1,22 @@
 {
   "current": {
-    "lastRunAt": "2026-12-26T06:50:11.852Z",
+    "lastRunAt": "2026-12-26T13:51:10.427Z",
     "lastBreach": {
-      "notifiedAt": "2026-12-26T06:50:11.852Z",
-      "peakHour": "2026-12-26T08:00",
-      "peakGustMph": 34.4,
-      "peakSustainedMph": 17.7
+      "notifiedAt": "2026-12-26T13:51:10.427Z",
+      "peakHour": "2026-12-26T14:00",
+      "peakGustMph": 29.3,
+      "peakSustainedMph": 15.2
     }
   },
   "history": [
     {
       "date": "2026-12-26",
-      "runs": 2,
+      "runs": 3,
       "errors": 0,
       "maxGustForecastMph": 39.4,
       "maxSustainedForecastMph": 20.4,
-      "breachesDetected": 1,
-      "notificationsSent": 1,
+      "breachesDetected": 2,
+      "notificationsSent": 2,
       "notifications": [
         {
           "at": "2026-12-26T06:50:11.852Z",
@@ -24,6 +24,13 @@
           "gustMph": 34.4,
           "sustainedMph": 17.7,
           "reason": "first-breach"
+        },
+        {
+          "at": "2026-12-26T13:51:10.427Z",
+          "forPeakHour": "2026-12-26T14:00",
+          "gustMph": 29.3,
+          "sustainedMph": 15.2,
+          "reason": "cooldown-expired"
         }
       ]
     },
