@@ -1,9 +1,19 @@
 {
   "current": {
-    "lastRunAt": "2026-12-27T23:01:07.297Z",
+    "lastRunAt": "2026-12-28T02:59:52.762Z",
     "lastBreach": null
   },
   "history": [
+    {
+      "date": "2026-12-28",
+      "runs": 1,
+      "errors": 0,
+      "maxGustForecastMph": 22.4,
+      "maxSustainedForecastMph": 11.4,
+      "breachesDetected": 0,
+      "notificationsSent": 0,
+      "notifications": []
+    },
     {
       "date": "2026-12-27",
       "runs": 5,
@@ -105,16 +115,6 @@
       "errors": 0,
       "maxGustForecastMph": 36.7,
       "maxSustainedForecastMph": 18.8,
-      "breachesDetected": 0,
-      "notificationsSent": 0,
-      "notifications": []
-    },
-    {
-      "date": "2026-12-21",
-      "runs": 4,
-      "errors": 0,
-      "maxGustForecastMph": 34.4,
-      "maxSustainedForecastMph": 17.7,
       "breachesDetected": 0,
       "notificationsSent": 0,
       "notifications": []
