@@ -1,9 +1,19 @@
 {
   "current": {
-    "lastRunAt": "2026-12-31T22:22:10.387Z",
+    "lastRunAt": "2027-01-01T02:56:59.063Z",
     "lastBreach": null
   },
   "history": [
+    {
+      "date": "2027-01-01",
+      "runs": 1,
+      "errors": 0,
+      "maxGustForecastMph": 26.6,
+      "maxSustainedForecastMph": 12.5,
+      "breachesDetected": 0,
+      "notificationsSent": 0,
+      "notifications": []
+    },
     {
       "date": "2026-12-31",
       "runs": 4,
@@ -93,16 +103,6 @@
           "reason": "cooldown-expired"
         }
       ]
-    },
-    {
-      "date": "2026-12-25",
-      "runs": 4,
-      "errors": 0,
-      "maxGustForecastMph": 41.8,
-      "maxSustainedForecastMph": 21.5,
-      "breachesDetected": 0,
-      "notificationsSent": 0,
-      "notifications": []
     }
   ]
 }
