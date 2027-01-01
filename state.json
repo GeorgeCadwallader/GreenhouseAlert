@@ -1,17 +1,12 @@
 {
   "current": {
-    "lastRunAt": "2027-01-01T10:31:10.489Z",
-    "lastBreach": {
-      "notifiedAt": "2027-01-01T10:31:10.489Z",
-      "peakHour": "2027-01-01T12:00",
-      "peakGustMph": 28.4,
-      "peakSustainedMph": 13.6
-    }
+    "lastRunAt": "2027-01-01T18:37:07.713Z",
+    "lastBreach": null
   },
   "history": [
     {
       "date": "2027-01-01",
-      "runs": 2,
+      "runs": 3,
       "errors": 0,
       "maxGustForecastMph": 28.4,
       "maxSustainedForecastMph": 13.6,
